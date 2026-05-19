@@ -1,0 +1,7 @@
+azure-ai-projects==2.1.0
+azure-identity==1.25.3
+openai==2.37.0
+openai[realtime]
+python-dotenv==1.2.2
+rich==15.0.0
+websockets==15.0.1
